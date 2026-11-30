@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/PWzoyUXj8ly0zyLrv">
+  <a href="https://share.google/Sgu3bH5x9Nvy23JmZ">
     <img src="https://img.shields.io/badge/⬇️%20DOWNLOAD%20STREAMTAPE%20TOOL-00897B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Download Streamtape Tool" />
   </a>
 </div>
@@ -218,7 +218,7 @@ Open the output folder to find your MP4.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/PWzoyUXj8ly0zyLrv">
+  <a href="https://share.google/Sgu3bH5x9Nvy23JmZ">
     <img src="https://img.shields.io/badge/🚀%20GET%20DOWNLOADER-00897B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Get Downloader" />
   </a>
 </div>
@@ -340,7 +340,7 @@ The tool itself is legal. You are responsible for the content you download.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/PWzoyUXj8ly0zyLrv">
+  <a href="https://share.google/Sgu3bH5x9Nvy23JmZ">
     <img src="https://img.shields.io/badge/⬇️%20START%20FREE%20DOWNLOAD-00897B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4DB6AC" alt="Start Free Download" />
   </a>
 </div>
